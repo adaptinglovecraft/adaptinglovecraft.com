@@ -730,9 +730,7 @@ Endnotes
 
 \[3] <https://www.youtube.com/shorts/CJq2v5XeQJA>
 
-\[4] Nae, Andrei (2022). *Immersion, Narrative, and Gender Crisis in Survival Horror Videogames*. London
-
-p. 16.
+\[4] Nae, Andrei (2022). *Immersion, Narrative, and Gender Crisis in Survival Horror Videogames*. London p. 16.
 
 \[5] Brown, Nicholas (2019). *Autonomy: The Social Ontology of Art under Capitalism*. Durham,  p. 27.
 
