@@ -11,13 +11,13 @@ draft: false
 pinned: false
 author: max-dreysse
 ---
-<!--\\\\\[if gte mso 9]><xml>
+<!--\\\\\\[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><!\\\\\[endif]-->
+</xml><!\\\\\\[endif]-->
 
-<!--\\\\\[if gte mso 9]><xml>
+<!--\\\\\\[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -57,9 +57,9 @@ author: max-dreysse
    <m:intLim m:val="subSup"/>
    <m:naryLim m:val="undOvr"/>
   </m:mathPr></w:WordDocument>
-</xml><!\\\\\[endif]-->
+</xml><!\\\\\\[endif]-->
 
-<!--\\\\\[if gte mso 9]><xml>
+<!--\\\\\\[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
   LatentStyleCount="376">
@@ -638,9 +638,9 @@ author: max-dreysse
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><!\\\\\[endif]-->
+</xml><!\\\\\\[endif]-->
 
-<!--\\\\\[if gte mso 10]>
+<!--\\\\\\[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -668,7 +668,7 @@ author: max-dreysse
 	mso-ansi-language:DE;
 	mso-fareast-language:EN-US;}
 </style>
-<!\\\\\[endif]-->
+<!\\\\\\[endif]-->
 
 <!--StartFragment-->
 
@@ -694,7 +694,7 @@ This leads us to the predictable point of this lengthy excursion. Since its rele
 
 ![](/media/house.jpeg)
 
-We can see how strongly both of these games differ from the 1993 original. Coloring the trees in the woods in a bright green, as the Game Boy Color version does, eliminates the possibility of seeing these woods as during nighttime: greyish, shady, threatening. This goes for most other regions as well, where the addition of colors is enough to mark a substantial shift in atmosphere. These changes are far surpassed by the extensive reimagining performed by the Nintendo Switch game, however. Here, to an even greater extent, the new style contradicts the original by positively determining many of the elements that had previously been left undefined. In the terminology used above, a modest way of describing the remake would be to say that it fully commits to one of the many possible "story worlds" the original game afforded. This version might depict, potentially, what some players imagined the island to “really” look like. But while the skeleton-shaped pixel amalgamations of the 1993 game could have represented something like the spooky-cute haunted mansion props of the new remake, they could have also stood in for terrifying, half decayed corpses. And it is exactly by making this openness explicit that the original asserted its world as unreal. The fact that these shapes stood in for something else was immediately obvious: *Link's Awakening* (1993) is not set in a pixelated world, it merely represents its world in a pixelated fashion. And in a game about the relation between reality and imagination, this abstract form of representation is meaningful: at the very least, it underscores the artificiality of the experience, and thereby brings the player closer to the protagonist, who too is living through the fantasy of another. But in *Link’s Awakening* (2019), the absence of visual and auditory markers of the representation’s incompleteness make it appear as though Link literally inhabits a toy world. The mediation therefore recedes from the center of attention to its fringes: nobody ever has to wonder what any given shape “is”, because the added details have filled in the gaps between the pixels. 
+We can see how strongly both of these games differ from the 1993 original. Coloring the trees in the woods in a bright green, as the Game Boy Color version does, eliminates the possibility of seeing these woods as during nighttime: greyish, shady, threatening. This goes for most other regions as well, where the addition of colors is enough to mark a substantial shift in atmosphere. These changes are far surpassed by the extensive reimagining performed by the Nintendo Switch game, however. Here, to an even greater extent, the new style contradicts the original by positively determining many of the elements that had previously been left undefined. In the terminology used above, a modest way of describing the remake would be to say that it fully commits to one of the many possible "story worlds" the original game afforded. This version might depict, potentially, what some players imagined the island to “really” look like. But while the skeleton-shaped pixel amalgamations of the 1993 game could have represented something like the spooky-cute haunted mansion props of the new remake, they could have also stood in for terrifying, half decayed corpses. And it is exactly by making this openness explicit that the original asserted its world as unreal. The fact that these shapes stood in for something else was immediately obvious: *Link's Awakening* (1993) is not set in a pixelated world, it merely represents its world in a pixelated fashion. And in a game about the relation between reality and imagination, this abstract form of representation is meaningful: at the very least, it underscores the artificiality of the experience, and thereby brings the player closer to the protagonist, who too is living through the fantasy of another. In *Link’s Awakening* (2019), on the other hand, the absence of visual and auditory markers of the representation’s incompleteness make it appear as though Link literally inhabits a toy world. The mediation therefore recedes from the center of attention to its fringes: nobody ever has to wonder what any given shape “is”, because the added details have filled in the gaps between the pixels. 
 
 ![](/media/stalfos.jpg)
 
