@@ -11,13 +11,13 @@ draft: false
 pinned: false
 author: max-dreysse
 ---
-<!--\[if gte mso 9]><xml>
+<!--\\[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><!\[endif]-->
+</xml><!\\[endif]-->
 
-<!--\[if gte mso 9]><xml>
+<!--\\[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -57,9 +57,9 @@ author: max-dreysse
    <m:intLim m:val="subSup"/>
    <m:naryLim m:val="undOvr"/>
   </m:mathPr></w:WordDocument>
-</xml><!\[endif]-->
+</xml><!\\[endif]-->
 
-<!--\[if gte mso 9]><xml>
+<!--\\[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
   LatentStyleCount="376">
@@ -638,9 +638,9 @@ author: max-dreysse
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><!\[endif]-->
+</xml><!\\[endif]-->
 
-<!--\[if gte mso 10]>
+<!--\\[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -668,7 +668,7 @@ author: max-dreysse
 	mso-ansi-language:DE;
 	mso-fareast-language:EN-US;}
 </style>
-<!\[endif]-->
+<!\\[endif]-->
 
 <!--StartFragment-->
 
@@ -700,7 +700,7 @@ We can see how strongly both of these games differ from the 1993 original. Color
 
 But is that a problem? Outside of overly zealous fan communities, who cares if an adaptation changes things about a given hypotext? As Linda Hutcheon has argued, “\[a]daptation is repetition … *without replication*” \[6]. If reproducing the original in every detail were the point of remakes, remakes would be utterly redundant. And because identity is never the goal, “fidelity criticism” – which takes divergences between original and adaptation as evidence for the latter’s failure – is widely regarded as banal. Daniel Feige has compellingly argued that we can only arrive at the standards by which to measure aesthetic success *from* the very game we are looking to pass judgement on \[7]. The original can be treated as material for an adaptation, much like historical sources or narrative tropes, but never as the normative framework to whose authority aesthetic judgement appeals. *Link’s Awakening DX* and *Link’s Awakening* (2019) may or may not be, in other words, good games; but whether they are depends not on their being faithful to *Link’s Awakening* (1993), but on their being faithful to themselves.
 
-Yet, we should not discard fidelity criticism too quickly. More to the point, I believe we can and should criticize games like *Link’s Awakening* (2019) for diverging from the games they remake. And the reason I think so is that these games are sold on a premise that amounts to an inverted version of the fidelity fallacy: they *advertise* themselves as being like the original, *only better*. Where the perfect adaptation of fidelity criticism would have been redundant, the implicit aim of the remake is to render the original redundant. Claiming to be better rather than ‘just’ different is what qualifies an adaptation as a remake to begin with. But claiming to be better, which is a quantitative statement, entails an assumption of qualitative equivalence. It is therefore the remake form itself that posits an identity in the standards of aesthetic success between new and old. If the standards of aesthetic success were unique to each game, how could a remake ever meaningfully enhance the original? In this sense, the error of fidelity criticism does not originate with the outraged fan upset over a remake’s infidelity: there actually *is* something dishonest about these texts, and hence a valid reason on the part of the customer to feel scammed by them.
+Yet, we should not discard fidelity criticism too quickly. More to the point, I believe we can and should criticize games like *Link’s Awakening* (2019) for diverging from the games they remake. And the reason I think so is that these games are sold on a premise that amounts to an inverted version of the fidelity fallacy: they *advertise* themselves as being like the original, *only better*. Where the perfect adaptation of fidelity criticism would have been redundant, the implicit aim of the remake is to render the original redundant. Claiming to be better rather than ‘just’ different is what qualifies an adaptation as a remake to begin with. But claiming to be better, which is a quantitative statement, entails an assumption of qualitative equivalence (the only way for something to be better than something else is if we assume it serves the same purpose). It is therefore the remake form itself that posits an identity in the standards of aesthetic success between new and old. If the standards of aesthetic success were unique to each game, how could a remake ever meaningfully enhance the original? In this sense, the error of fidelity criticism does not originate with the outraged fan upset over a remake’s infidelity: there actually *is* something dishonest about these texts, and hence a valid reason on the part of the customer to feel scammed by them.
 
 But as it turns out, the fallacy also does not emerge during the marketing for or reception of any individual game. Because neither the Nintendo e-shop page for *Link’s Awakening* (2019) nor any of the other advertisements for the game I could find online feature the word “remake”, and the same is true for the recently announced *Ocarina of Time* (2026). In the description of the former, the publisher states rather modestly that it “reimagines” the original in “stunning detail”. This is marketing lingo, sure, but it is also not entirely dishonest. Does this mean that what I just said was false and *Link’s Awakening* (2019) is simply a new text that is inspired by one that is old? On the contrary: I think that Nintendo’s modesty only serves to highlight the ubiquity of the aforementioned fallacy. Because if we google these games, we will constantly find both referred to as remakes, be it on Wikipedia, in online newspapers or on Reddit or YouTube. And even if the publisher does not claim the remake replaces the original, the public does it for them, as when IGN notes that “the 2019 remake is out to correct mistakes and make more perfect what came before” \[8]. The publisher, in other words, does not need to mark its game as remake for it to be received as such: in gaming, there simply are no other concepts to account for games that are directly based on other games \[9]. Why adapt a game, the consensus holds, if not to make it unequivocally better?
 
@@ -719,8 +719,6 @@ As the above Adorno/Horkheimer quote suggests, however, this situation does not 
 “The great trouble with art in this country \[the United States] at present, and apparently in France also, is that there is no spirit of revolt – no new ideas appearing among the younger artists. They are following along the paths beaten out by their predecessors, trying to do better what their predecessors have already done. In art there is no such thing as perfection. And a creative lull occurs always when artists of a period are satisfied to pick up a predecessor’s work where he dropped it and attempt to continue what he was doing.”
 
 \-Marcel Duchamp
-
- 
 
 Endnotes
 
