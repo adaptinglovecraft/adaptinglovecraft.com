@@ -11,13 +11,13 @@ draft: false
 pinned: false
 author: max-dreysse
 ---
-<!--\\[if gte mso 9]><xml>
+<!--\\\[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><!\\[endif]-->
+</xml><!\\\[endif]-->
 
-<!--\\[if gte mso 9]><xml>
+<!--\\\[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -57,9 +57,9 @@ author: max-dreysse
    <m:intLim m:val="subSup"/>
    <m:naryLim m:val="undOvr"/>
   </m:mathPr></w:WordDocument>
-</xml><!\\[endif]-->
+</xml><!\\\[endif]-->
 
-<!--\\[if gte mso 9]><xml>
+<!--\\\[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
   LatentStyleCount="376">
@@ -638,9 +638,9 @@ author: max-dreysse
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><!\\[endif]-->
+</xml><!\\\[endif]-->
 
-<!--\\[if gte mso 10]>
+<!--\\\[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -668,7 +668,7 @@ author: max-dreysse
 	mso-ansi-language:DE;
 	mso-fareast-language:EN-US;}
 </style>
-<!\\[endif]-->
+<!\\\[endif]-->
 
 <!--StartFragment-->
 
@@ -686,7 +686,7 @@ Because at first glance, *Link’s Awakening* doesn’t really seem to be after 
 
 This textual open-ness should not be mistaken for a mere absence of authorial commitment, however. Because players will intuitively fill in the vast representational gaps as in a Rorschach test, mentally expanding pixel collection and sonic landscape into what Andrei Nae calls a coherent “story world” \[4]. And while this story world will be different for every player, it will still be negatively authored by the game, which curates the ambiguities to which imagination and fantasy are attracted and from which they branch outward. In this sense, the interpretative leeway the player gets to enjoy is a positive quality the game itself produces or at the very least structures. We never know exactly what is going on or what something is ‘really’ meant to sound or look like, but we know enough to follow along and stay engaged.
 
-The game does this, not least, by having its main quest be not ambiguous at all. The imperative to collect the magical instruments and escape the island is what motivates player action and thereby serves as the experiential glue for it all: *to win, do this*. By constraining interactivity, *Link’s Awakening* is able to bind its representational ambiguity to a set and predetermined narrative structure. Upon conclusion, the opposition between action and imagination created by the game is suddenly turned thematically meaningful. This happens once it is revealed that the protagonist Link is trapped in somebody else’s dream: the titular “awakening” is not what happens during the game, but upon its conclusion. Link’s quest to end the dream therefore ends up overlapping with the player’s quest to stop playing. For both, the joyful exploration of a dream world goes hand in hand with the material submission to forces outside their control. I can interpret the island’s pixels and sounds whichever way I like, but if I want to play the game I have to follow the rules and eventually arrive at the only possible ending. Link has all kinds of meaningful friendships on the island, but their existence depends on his continued slumber – a slumber that distracts him from the fact that he is actually shipwrecked and in the middle of the ocean, all by himself. *Link’s Awakening* tells a story about escapism, but not a moralistic one. “Only the memory of this dream will live in the waking world”, the dreamer says in the final cutscene, “come \[player name]… let us awaken… together!!!”. As the island dissolves, the game does not show us any vanquished foes or conquered territories: instead of a triumphant victory lap, our reward is seeing the friendly villagers who helped us in our quest vanish into thin air. Waking up is painful, but it is also inevitable.
+The game does this, not least, by having its main quest be not ambiguous at all. The imperative to collect the magical instruments and escape the island is what motivates player action and thereby serves as the experiential glue for it all: *to win, do this*. By constraining interactivity, *Link’s Awakening* is able to bind its representational ambiguity to a set and predetermined narrative structure. Upon its conclusion, the opposition between action and imagination created by the game is suddenly turned thematically meaningful. This happens once it is revealed that the protagonist Link is trapped in somebody else’s dream: the titular “awakening” is not what happens during the game, but upon its conclusion. Link’s quest to end the dream therefore ends up overlapping with the player’s quest to stop playing. For both, the joyful exploration of a dream world goes hand in hand with the material submission to forces outside their control. I can interpret the island’s pixels and sounds whichever way I like, but if I want to play the game I have to follow the rules and eventually arrive at the only possible ending. Link has all kinds of meaningful friendships on the island, but their existence depends on his continued slumber – a slumber that distracts him from the fact that he is actually shipwrecked and in the middle of the ocean, all by himself. *Link’s Awakening* tells a story about escapism, but not a moralistic one. “Only the memory of this dream will live in the waking world”, the dreamer says in the final cutscene, “come \[player name]… let us awaken… together!!!”. As the island dissolves, the game does not show us any vanquished foes or conquered territories: instead of a triumphant victory lap, our reward is seeing the friendly villagers who helped us in our quest vanish into thin air. Waking up is painful, but it is also inevitable.
 
 *Link’s Awakening* (1993) thus allegorizes the beauty and simultaneous limitations of fictional ludic worlds by likening them to dreams. But as I said above, what I find particularly significant about the game is how it renders not just acceptable but positively meaningful an audiovisual style that we have otherwise grown accustomed to explaining purely by reference to external limitations. The textual openness, the abstract, pixelated shapes, the beeps and boops of the soundtrack; all of these are consequences of the technical possibilities of the Game Boy’s hardware – but they are also, simultaneously, aesthetically necessary. Because if the game did not so transparently rely on the mental patchwork performed by the player, if it did not so openly flout itself as an exercise in imagination, then its likening of game to dream would, presumably, not bear the same force. To use the words of art critic Nicholas Brown, the “medium as determining instance … is suspended” by the game’s mediation of materiality in the production of meaning \[5]. We are justified in asking: do the game’s graphics look the way they do because they ought to fit on a 32kb cartridge, or because of authorial determinations? The answer, of course, is that both applies. The game’s success lies in enabling two alternative, yet perfectly coherent descriptions: one causal, the other intentional. It may be helpful to broaden the perspective here. Why was *Nosferatu* (1922) shot in black and white? Why did *Jaws* (1975) withhold depictions of the shark for most of its runtime? Why, more to the context of this website, did Lovecraft write fiction and not, say, produce movies? One way of defining art is to say that its work lies in complicating the determinations inherent in the material that forms its base. Sure, putting a massive fake shark on screen during the 1970s was a lot of work and therefore expensive. But as *Jaws* is carefully and inventively constructed around the visual absence of its main villain, the shark’s non-representation is also part of why the film works the way it does, of how it creates suspense, etc.. So, while additional funding may have led to more screentime for the beast, it would also, indubitably, have led to a very different, and perhaps less successful, screenplay. There is therefore not just a material *cause* for *Jaws*’ treatment of its antagonist, but also an aesthetic *argument* – and the same, I’d wager, goes for *Link’s Awakening*’s mode of representation.
 
@@ -694,7 +694,7 @@ This leads us to the predictable point of this lengthy excursion. Since its rele
 
 ![](/media/house.jpeg)
 
-We can see how strongly both of these games differ from the 1993 original. Coloring the trees in the woods in a bright green, as the Game Boy Color version does, eliminates the possibility of seeing these woods as during nighttime: greyish, shady, threatening. This goes for most other regions as well, where the addition of colors is enough to mark a substantial shift in atmosphere. These changes are far surpassed by the extensive reimagining performed by the Nintendo Switch game, however. Here, to an even greater extent, the new style contradicts the original by positively determining many of the elements that had previously been left undefined. In the terminology used above, a modest way of describing the remake would be to say that it fully commits to one of the many possible "story worlds" the original game afforded. This could, potentially, have been how some players imagined the island to “really” look like. But while the skeleton-shaped pixel amalgamations of the 1993 game could have represented something like the spooky-cute haunted mansion props of the new remake, they could have also stood in for terrifying, half decayed corpses. And it is exactly by making this openness explicit that the original asserted its world as unreal. The fact *that* these shapes stood in for something else was immediately obvious: Link clearly did not exist in a pixelated world, the pixelated visuals were simply a way of representing an island produced in somebody’s imagination. In *Link’s Awakening* (2019), on the other hand, the absence of visual and auditory markers of the representation’s incommensurability make it appear as though Link literally inhabits a toy world. The mediation therefore recedes from the center of attention to its fringes: nobody ever has to wonder what any given shape “is”, because the added details have filled in the gaps between the pixels. The new island’s appearance could still be plausibly described as dreamlike, but this only shows how loose the category of “dreamlikeness” ultimately is: obviously, not all texts about dreams are thematically similar.
+We can see how strongly both of these games differ from the 1993 original. Coloring the trees in the woods in a bright green, as the Game Boy Color version does, eliminates the possibility of seeing these woods as during nighttime: greyish, shady, threatening. This goes for most other regions as well, where the addition of colors is enough to mark a substantial shift in atmosphere. These changes are far surpassed by the extensive reimagining performed by the Nintendo Switch game, however. Here, to an even greater extent, the new style contradicts the original by positively determining many of the elements that had previously been left undefined. In the terminology used above, a modest way of describing the remake would be to say that it fully commits to one of the many possible "story worlds" the original game afforded. This version might depict, potentially, what some players imagined the island to “really” look like. But while the skeleton-shaped pixel amalgamations of the 1993 game could have represented something like the spooky-cute haunted mansion props of the new remake, they could have also stood in for terrifying, half decayed corpses. And it is exactly by making this openness explicit that the original asserted its world as unreal. The fact *that* these shapes stood in for something else was immediately obvious: Link clearly did not exist in a pixelated world, the pixelated visuals were simply a way of representing an island produced in somebody’s imagination. In *Link’s Awakening* (2019), on the other hand, the absence of visual and auditory markers of the representation’s incommensurability make it appear as though Link literally inhabits a toy world. The mediation therefore recedes from the center of attention to its fringes: nobody ever has to wonder what any given shape “is”, because the added details have filled in the gaps between the pixels. The new island’s appearance could still be plausibly described as dreamlike, but this only shows how loose the category of “dreamlikeness” ultimately is: obviously, not all texts about dreams are thematically similar.
 
 ![](/media/stalfos.jpg)
 
