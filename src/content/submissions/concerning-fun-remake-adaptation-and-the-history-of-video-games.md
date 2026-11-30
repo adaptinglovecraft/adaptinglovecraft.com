@@ -1,5 +1,5 @@
 ---
-title: "**Concerning Fun: Remake, Adaptation, and the History of Video Games**"
+title: "Concerning Fun: Remake, Adaptation, and the History of Video Games"
 hook: "Video game remakes are a special kind of adaptation that is worth paying
   attention to. "
 image: /media/games_600_400.webp
