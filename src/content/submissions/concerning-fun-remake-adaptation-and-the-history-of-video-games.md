@@ -11,13 +11,13 @@ draft: false
 pinned: false
 author: max-dreysse
 ---
-<!--\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><!\\\\\\[endif]-->
+</xml><!\\\\\\\[endif]-->
 
-<!--\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -57,9 +57,9 @@ author: max-dreysse
    <m:intLim m:val="subSup"/>
    <m:naryLim m:val="undOvr"/>
   </m:mathPr></w:WordDocument>
-</xml><!\\\\\\[endif]-->
+</xml><!\\\\\\\[endif]-->
 
-<!--\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
   LatentStyleCount="376">
@@ -638,9 +638,9 @@ author: max-dreysse
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><!\\\\\\[endif]-->
+</xml><!\\\\\\\[endif]-->
 
-<!--\\\\\\[if gte mso 10]>
+<!--\\\\\\\[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -668,7 +668,7 @@ author: max-dreysse
 	mso-ansi-language:DE;
 	mso-fareast-language:EN-US;}
 </style>
-<!\\\\\\[endif]-->
+<!\\\\\\\[endif]-->
 
 <!--StartFragment-->
 
@@ -702,11 +702,11 @@ But is that a problem? Outside of overly zealous fan communities, who cares if a
 
 Yet, we should not discard fidelity criticism too quickly. More to the point, I believe we can and should criticize games like *Link’s Awakening* (2019) for diverging from the games they remake. And the reason I think so is that these games are sold on a premise that amounts to an inverted version of the fidelity fallacy: they *advertise* themselves as being like the original, *only better*. Where the perfect adaptation of fidelity criticism would have been redundant, the implicit aim of the remake is to render the original redundant. Claiming to be better rather than ‘just’ different is what qualifies an adaptation as a remake to begin with. But claiming to be better, which is a quantitative statement, entails an assumption of qualitative equivalence (the only way for something to be better than something else is if we assume it serves the same purpose). It is therefore the remake form itself that posits an identity in the standards of aesthetic success between new and old. If the standards of aesthetic success were unique to each game, how could a remake ever meaningfully enhance the original? In this sense, the error of fidelity criticism does not originate with the outraged fan upset over a remake’s infidelity: there actually *is* something dishonest about these texts, and hence a valid reason on the part of the customer to feel scammed by them.
 
-This becomes rather obvious when looking at the way remakes are marketed and discussed. The PlayStation e-shop page of the 2020 *Demon’s Souls* remake describes the game as a “masterfully enhanced” version of the 2009 original. On the *Silent Hill 2* remake’s Steam page (2024) we learn that with “ray tracing and other cutting-edge technical enhancements, the world of Silent Hill and its unsettling ambiance is even realer than before.” The *Metal Gear Solid 3* remake “enhance\[s] the jungle atmosphere”, the remake of *Resident Evil 4* features “modernized gameplay … and vividly detailed graphics”, in *Dead Space* (2023) the “classic \[from 2008] returns, completely rebuilt to offer an even more immersive experience – including visual, audio, and gameplay improvements – while”, on the other hand, “staying faithful to the original game’s thrilling vision”. Nintendo, by comparison, appears almost restrained in its marketing lingo. *Link’s Awakening* (2019), says the e-shop in rather neutral terms, “reimagines” the original in “stunning detail”. But Nintendo’s apparent modesty merely underscores the ubiquity of the replacement-paradigm. Aslong as the public has internalized the notion anyhow, there is no need for publishers to market their remakes as replacements of older texts. This is exemplified by IGN, who noted enthusiastically that “the 2019 remake is out to correct mistakes and make more perfect what came before” \[8].
+This becomes rather obvious when looking at the way remakes are marketed and discussed. The PlayStation e-shop page of the 2020 *Demon’s Souls* remake describes the game as a “masterfully enhanced” version of the 2009 original. On the *Silent Hill 2* remake’s Steam page (2024) we learn that with “ray tracing and other cutting-edge technical enhancements, the world of Silent Hill and its unsettling ambiance is even realer than before.” The *Metal Gear Solid 3* remake “enhance\[s] the jungle atmosphere”, the remake of *Resident Evil 4* features “modernized gameplay … and vividly detailed graphics”, in *Dead Space* (2023) the “classic \[from 2008] returns, completely rebuilt to offer an even more immersive experience – including visual, audio, and gameplay improvements – while”, on the other hand, “staying faithful to the original game’s thrilling vision”. Nintendo, by comparison, appears almost restrained in its marketing lingo. *Link’s Awakening* (2019), says the e-shop in rather neutral terms, “reimagines” the original in “stunning detail”. But Nintendo’s apparent modesty merely underscores how established the replacement-paradigm truly is: the public knows what to expect from these games anyhow, hence IGN's unprompted pronouncement that “the 2019 remake is out to correct mistakes and make more perfect what came before” \[8]. There is no need for a publisher to posit that their remake intends to render the original obsolete if that aspiration is already entailed by the very form of the remake. Put more starkly: why even remake a game, if not to create a better version of it?
 
-Most of us would take offense with the notion that Mark Rothko’s paintings are worse than those of William Baker on account of looking less like photographs – we may privately prefer either of the two (\*cough\* Rothko \*cough\*), but intersubjectively the differences between them are of a qualitative kind and therefore not comparable in the quantitative terms of more or less, better or worse. Yet, in video games, most of us would intuitively subscribe to the formally equivalent idea that *Silent Hill 2* (2024) looks better than *Silent Hill 2* (2001). By broad consensus, the aesthetics of video games are, in a not entirely meaningless sense, quantifiable: by increasing the amount of detail in their representation, for instance, most games can be “enhanced”. The belief that a video game could be just like another except better is not the result of any individual marketing effort, nor is it the error of particular, overly attached fan communities: it is an economically and socially productive ideologeme that permeates all of commercialized gaming culture.
+Most of us would take offense with the notion that Mark Rothko’s paintings are worse than those of William Baker on account of looking less like photographs – we may privately prefer either of the two (\*cough\* Rothko \*cough\*), but intersubjectively the differences between them are of a qualitative kind and therefore not comparable in the quantitative terms of more or less, better or worse. Similarly, the idea that cubist paintings could be improved by repainting them in a less abstract, more realistic style comes across as absurd, if not outright offensive. Yet, in video games, most of us would intuitively subscribe to the formally equivalent idea that *Silent Hill 2* (2024) looks better than *Silent Hill 2* (2001). The aesthetics of video games are quantifiable: by increasing the amount of detail in their representation, for instance, most of them can be “enhanced”. This axiom, that it is possible for a video game to be exactly like another but also better, is an economically and socially productive ideologeme that underlies all of our commercialized video gaming culture.
 
-One consequence of this is that new gaming hardware has a sales pitch. It is unlikely customers would have spent 600$ on a PlayStation 3 in 2006 if they hadn’t been convinced it represented an improvement of rather than an equivalent to older, much cheaper consoles. And the reason a PlayStation 3 exists in the first place is that customers predictably stopped buying PlayStation 2’s after Microsoft released the technologically more advanced Xbox 360 in 2005. If our appreciation of video game aesthetics weren’t as scalable as the processing power of microchips, the video game industry could not exist in its current form. What remakes are a particularly stark symptom of is therefore the aestheticization of technological development: “the interest of countless consumers is focused on the technology, not on the rigidly repeated, threadbare and half-abandoned content” \[9]. Remakes promise adjustments to the original that occur on a purely technological level: same text, different hardware. What is entailed by the implicit value judgement of the form, i.e. the idea that the remake is like the original *only better*, is the agreement that new hardware equals better games.
+Among other things, it provides new gaming hardware with a sales pitch. It is unlikely customers would have spent 600$ on a PlayStation 3 in 2006 if they hadn’t been convinced it represented an improvement of rather than an equivalent to older, much cheaper consoles. And the reason a PlayStation 3 exists in the first place is that customers predictably stopped buying PlayStation 2’s after Microsoft released the technologically more advanced Xbox 360 in 2005. If our appreciation of video game aesthetics weren’t as scalable as the processing power of microchips, the video game industry could not exist in its current form. What remakes are a particularly stark symptom of is therefore the aestheticization of technological development: “the interest of countless consumers is focused on the technology, not on the rigidly repeated, threadbare and half-abandoned content” \[9]. Remakes promise adjustments to the original that occur on a purely technological level: same text, different hardware. What the form of the remake entails, in other words, is the agreement that new hardware equals better games.
 
 Time to tie all of this back to the beginning. The dynamic we have just described accomplishes by consensus what the legal and technological removal of games from public access achieves by repression: from the perspective of video game corporations, both are strategies to control customer behavior and orient them toward spending more money on new products. The fascination with remakes is therefore accompanied by a widespread sense that old games are obsolete and not worth paying attention to. *Link’s Awakening* (1993) is hard to come by these days. Not only are copies of the game expensive, purchasing them also comes with a risk: Game Boy cartridges have a built-in and difficult-to-replace battery that is used to store save files. That battery has a limited life span, meaning that if you are unlucky, your copy is dead on arrival. On the Nintendo Switch, the only available version of the game is *Link’s Awakening DX* (1998). But while Nintendo has quit selling the 1993 original, you can bet your ass that they still strike distributors of digital copies of the game with copyright claims. This is what “killing” games looks like in practice.
 
