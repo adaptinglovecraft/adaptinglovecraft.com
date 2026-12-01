@@ -11,13 +11,13 @@ draft: false
 pinned: false
 author: max-dreysse
 ---
-<!--\\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\\[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><!\\\\\\\[endif]-->
+</xml><!\\\\\\\\[endif]-->
 
-<!--\\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\\[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -57,9 +57,9 @@ author: max-dreysse
    <m:intLim m:val="subSup"/>
    <m:naryLim m:val="undOvr"/>
   </m:mathPr></w:WordDocument>
-</xml><!\\\\\\\[endif]-->
+</xml><!\\\\\\\\[endif]-->
 
-<!--\\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\\[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
   LatentStyleCount="376">
@@ -638,9 +638,9 @@ author: max-dreysse
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><!\\\\\\\[endif]-->
+</xml><!\\\\\\\\[endif]-->
 
-<!--\\\\\\\[if gte mso 10]>
+<!--\\\\\\\\[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -668,7 +668,7 @@ author: max-dreysse
 	mso-ansi-language:DE;
 	mso-fareast-language:EN-US;}
 </style>
-<!\\\\\\\[endif]-->
+<!\\\\\\\\[endif]-->
 
 <!--StartFragment-->
 
@@ -676,9 +676,9 @@ Recently, the European citizens’ initiative *Stop Killing Games* found its dem
 
 In the same week of the initiative’s (preliminary) defeat, Nintendo announced the upcoming release of a remade version of *The Legend of Zelda: Ocarina of Time* (1998), a near-universally acknowledged classic of gaming culture. Online, the news was largely received enthusiastically: with a complete mechanical, auditory, and most of all visual overhaul, the remake promises an opportunity for fans to revisit, and for the unitiated to experience for the first time, one of gaming’s most significant historical works. An umambiguously good thing, then? A few commentators have expressed skepticism. Most pervasive among the preemptive criticisms is the concern that Nintendo’s efforts to reimagine *Ocarina of Time* might result in an altered, inauthentic rendition of the canonical game \[3]. For the sake of argument, let us assume that these are more than the narcissistic lamentations of overly attached fan communities. As it turns out, there may in fact be something to these concerns.
 
-The two events recounted above are linked by a common theme: both are symptoms of a dynamic which sees the video game industry repress its own past. Instead of just thinking about the loss of history as a development expressed by what is taken away, then, we can also consider its articulation through that which is given. Copyright claims and server shutdowns are two ways in which the industry’s precarious relation to its history becomes manifest; the video games produced and sold are another. By positioning new games as unequivocally “better”, the obsolescence of old games is established aesthetically. The remake, a tremendously popular ‘genre’ that has nothing less than the mediation of history for its object, is a prime object to study this process. Through games like *Ocarina of Time* (2026), the industry openly negotiates its past: what games are worth remaking, what about them is timeless and should be preserved, what is dated and should be consigned to history? Remakes take a stance on these questions, and I believe that as critics, part of our job should be to make these implicit claims explicit.
+The two events recounted above are linked by a common theme: both are symptoms of a dynamic which sees the video game industry repress its own past. Instead of just thinking about the loss of history as a development expressed by what is taken away, we can also consider its articulation through that which is given. Copyright claims and server shutdowns are two ways in which the industry’s precarious relation to its history becomes manifest; the video games produced and sold are another. By positioning new games as unequivocally “better”, the obsolescence of old games is established aesthetically. The remake, a tremendously popular ‘genre’ that has nothing less than the mediation of history for its object, is a prime object to study this process. Through games like *Ocarina of Time* (2026), the industry openly negotiates its past: what games are worth remaking, what about them is timeless and should be preserved, what is dated and should be consigned to history? Remakes take a stance on these questions, and I believe that as critics, part of our job should be to make these implicit claims explicit.
 
-Sometime during the early 2000s, a middle school classmate of mine lent me their copy of *The Legend of Zelda: Link’s Awakening* (1993) for the Nintendo Game Boy. It was my first encounter with a Zelda game, and I fell in love with it almost immediately. Besides it being generally well-designed, what I remember most distinctly about *Link’s Awakening* is its mood: the game is imprinted in my memory as a somber game, on a console that – for me – had always been about lighthearted fun. I had of course been emotionally rattled by Game Boy games before, mostly in furious anger over missing this or that jump in *Mega Man* or *Super Mario*, but not by feelings of loss, of genuine melancholy. *Link’s Awakening*, for me, introduced a new color to the emotional palette of video games, and it did so in 160 x 144 pixels, four shades of green and an 8-bit soundtrack.
+Allow me to begin with a story. Sometime during the early 2000s, a middle school classmate of mine lent me their copy of *The Legend of Zelda: Link’s Awakening* (1993) for the Nintendo Game Boy. It was my first encounter with a Zelda game, and I fell in love with it almost immediately. Besides it being generally well-designed, what I remember most distinctly about *Link’s Awakening* is its mood: the game is imprinted in my memory as a somber game, on a console that – for me – had always been about lighthearted fun. I had of course been emotionally rattled by Game Boy games before, mostly in furious anger over missing this or that jump in *Mega Man* or *Super Mario*, but not by feelings of loss, of genuine melancholy. *Link’s Awakening*, for me, introduced a new color to the emotional palette of video games, and it did so in 160 x 144 pixels, four shades of green and an 8-bit soundtrack.
 
 Obviously, such an account should be approached with suspicion: I was an easily distracted and often melancholic child back then, so who knows where the somber mood came from. Also, many years have passed since then, so my memory could be betraying me. It is tempting to ascribe the protestations of outraged fan communities against new versions of beloved titles entirely to such subjective factors. But after having replayed the game recently, I found myself resubscribing to my original impression. And what’s more, I realized that the game did not feel melancholic *despite* its technical limitations, but, stunningly, as a consequence of them. 
 
