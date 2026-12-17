@@ -11,13 +11,13 @@ draft: false
 pinned: false
 author: max-dreysse
 ---
-<!--\\\\\\\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\\\\\\\[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
-</xml><!\\\\\\\\\\\\[endif]-->
+</xml><!\\\\\\\\\\\\\[endif]-->
 
-<!--\\\\\\\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\\\\\\\[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -57,9 +57,9 @@ author: max-dreysse
    <m:intLim m:val="subSup"/>
    <m:naryLim m:val="undOvr"/>
   </m:mathPr></w:WordDocument>
-</xml><!\\\\\\\\\\\\[endif]-->
+</xml><!\\\\\\\\\\\\\[endif]-->
 
-<!--\\\\\\\\\\\\[if gte mso 9]><xml>
+<!--\\\\\\\\\\\\\[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
   LatentStyleCount="376">
@@ -638,9 +638,9 @@ author: max-dreysse
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
-</xml><!\\\\\\\\\\\\[endif]-->
+</xml><!\\\\\\\\\\\\\[endif]-->
 
-<!--\\\\\\\\\\\\[if gte mso 10]>
+<!--\\\\\\\\\\\\\[if gte mso 10]>
 <style>
  /* Style Definitions */
  table.MsoNormalTable
@@ -668,7 +668,7 @@ author: max-dreysse
 	mso-ansi-language:DE;
 	mso-fareast-language:EN-US;}
 </style>
-<!\\\\\\\\\\\\[endif]-->
+<!\\\\\\\\\\\\\[endif]-->
 
 <!--StartFragment-->
 
@@ -676,7 +676,7 @@ Recently, the European citizens’ initiative *Stop Killing Games* found its dem
 
 In the same week of the initiative’s (preliminary) defeat, Nintendo announced the upcoming release of a remade version of *The Legend of Zelda: Ocarina of Time* (1998), a near-universally acknowledged classic of gaming culture. Online, the news was largely received enthusiastically: with a complete mechanical, auditory, and most of all visual overhaul, the remake promises an opportunity for fans to revisit, and for the unitiated to experience for the first time, one of gaming’s most significant historical works. An umambiguously good thing, then? A few commentators have expressed skepticism. Most pervasive among the preemptive criticisms is the concern that Nintendo’s efforts to reimagine *Ocarina of Time* might result in an altered, inauthentic rendition of the canonical game \[3]. For the sake of argument, let us assume that these are more than the narcissistic lamentations of overly attached fan communities. If framed correctly, they point to a tension potentially worth thinking about.
 
-And here is why: The two events recounted above are linked by a common theme: both are symptoms of a dynamic which sees the video game industry repress its own past. Instead of just thinking about the loss of history as a development expressed by what is taken away, we can also consider its articulation through that which is given. Copyright claims and server shutdowns are two ways in which the industry’s precarious relation to its history becomes manifest; the video games produced and sold are another. By positioning new games as unequivocally “better”, the obsolescence of old games is established aesthetically. The remake, a tremendously popular ‘genre’ that has nothing less than the mediation of history for its object, is a prime object to study this process. Through games like *Ocarina of Time* (2026), the industry openly negotiates its past. What games are worth remaking, what about them is timeless and should be preserved, what is dated and should be consigned to history? Remakes take a stance on these questions, and as critics, part of our job should be to make these implicit claims explicit. Fundamentally, remakes presuppose that it is possible to reproduce the same game using different, usually more advanced technology. Whether they are correct in this presupposition, however, is impossible to say generally, since it depends on the specific game in question. The position that a game can be improved without being essentially changed entails the position that there are elements of it that are inessential and can therefore be altered without fundamentally altering the totality they are a part of. Depending on where you stand, this will be true in many cases: would Ocarina of Time still be Ocarina of Time if we added accessibility options like a colorblind mode or adjustable difficulty levels to it? I would think yes (though your mileage may differ). In any case, it is something we can have arguments about, because it ultimately depends on what any of us think is constitutive of the original game. If the most compelling reading of Ocarina of Time we can come up with is one that depends on the game's difficulty, for instance, adjustable difficulty levels might lead to different readings, i.e. to a different meaning, and therefore to a different game. Since there is no way to know for sure at this point, I suggest looking at another game that seems predestined to serve as a point of comparison.
+And here is why: The two events recounted above are linked by a common theme: both are symptoms of a dynamic which sees the video game industry repress its own past. Instead of just thinking about the loss of history as a development expressed by what is taken away, we can also consider its articulation through that which is given. Copyright claims and server shutdowns are two ways in which the industry’s precarious relation to its history becomes manifest; the video games produced and sold are another. By positioning new games as unequivocally “better”, the obsolescence of old games is established aesthetically. The remake, a tremendously popular ‘genre’ that has nothing less than the mediation of history for its object, is a prime object to study this process. Through games like *Ocarina of Time* (2026), the industry openly negotiates its past. What games are worth remaking, what about them is timeless and should be preserved, what is dated and should be consigned to history? Remakes take a stance on these questions, and as critics, part of our job should be to make these implicit claims explicit. Fundamentally, remakes presuppose that it is possible to reproduce the same game using different, usually more advanced technology. Whether they are correct in this presupposition, however, is impossible to say generally. The position that a game can be improved without being essentially changed entails the position that there are elements of it that are inessential and can therefore be replaced without fundamentally altering the totality, i.e. the game, they are a part of. Depending on where you stand, this will be true in many, but not all cases: would *Ocarina of Time* still be the same game if accessibility options like a colorblind mode or adjustable difficulty levels were added to it? I would think yes (though your mileage may differ). In any case, it is something we can have arguments about, because it ultimately depends on what we think is essential about the original game. If our reading of *Ocarina of Time* depends on the game's difficulty, for instance, adjustable difficulty levels might lead to different readings, i.e. to a different meaning, and therefore to a different game. Whether or not a game constitutes a changed version of another game, or a new game altogether, is an interpretative question: it depends on what we think the game is "about". Let us thus consider a Zelda game that has already been released and remade and is therefore available for interpretation: *Link's Awakening* (1993).
 
 It is both trivial and complicated to explain what *Link's Awakening* (1993) is all about. While the game has a plot, that plot is told in just few lines of dialogue and even fewer cutscenes. On the one hand, it tells a super simple story: Link, the protagonist, is caught by a storm while traveling on a tiny wooden boat. The game begins as he wakes up, stranded on the shore of an island, with the sole goal of escaping from it. But *Link's Awakening*'s simplicity is not experienced as one-dimensional, but rather as conspiratorial. In a variety of ways, the game suggests the presence of things unspoken and information withheld. The tropical island the game is set on is a strange and geologically contrived arrangement of deserts, swamps, mountains and forests, all in implausible proximity to each other, devoid of color, filled with objects, monsters and characters that have in common only that they are minimalistic, pixelated abstractions. Some are even taken from other Nintendo games, such as Yoshi and Kirby, adding to the sense of wrongness that pervades all of the world design. Then there is the sound. *Link’s Awakening* is, among other things, a game about collecting eight magical instruments which, we are made to understand, are irresistibly beautiful. As players, however, we hear their sound in the form of 8-bit tunes. The stark contrast between the Game Boy sounds and the classical music they are meant to represent emphasize the game’s mediatedness: we are, the game seldom stops to remind us, dealing with abstract representations, not mimetic reproductions of the ‘real’ thing. Everything is pronouncedly incomplete and depends on player investment to produce anything resembling meaning.
 
